@@ -1,6 +1,6 @@
 # Auto Player - Automatically play a randomized list of videos.
 
-## Launch the Auto Player
+## Using the Auto Player
 Execute the Auto Player.bat.
 * The .bat file allows for execution without the use of a powershell window.
 
