@@ -4,6 +4,8 @@
 Execute the Auto Player.bat.
 * The .bat file allows for execution without the use of a powershell window.
 
-The Auto Player will search for any videos within the same directory as well as all subdirectories
+The Auto Player will search for any videos within the same directory as well as all subdirectories.
 
-VLC will open and play the generated playlist, playing the next video automatically after each one ends
+It will create a randomized playlist of all videos found.
+
+VLC will open and play the generated playlist, playing the next video automatically after each one ends.
